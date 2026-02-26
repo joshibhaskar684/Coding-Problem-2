@@ -1,0 +1,6 @@
+all the dsa problem before binary search tree are stored in 
+file location where all folder are located:-
+
+C:\Users\joshi\OneDrive\Desktop\btechcse4sem
+the folder in which simple /normal dsa file located is 
+C:\Users\joshi\OneDrive\Desktop\btechcse4sem\javaafter27dec
